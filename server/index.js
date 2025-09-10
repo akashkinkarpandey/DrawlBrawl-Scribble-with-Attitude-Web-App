@@ -12,7 +12,6 @@ const PORT = process.env.PORT || 8080;
 
 app.use(
   cors({
-    //origin: [CLIENT_URL],
      origin: [CLIENT_URL],
   })
 );
